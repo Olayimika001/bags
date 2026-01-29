@@ -16,7 +16,7 @@ const shop = useShopStore();
           <div class="flex justify-between w-full">
             <div class="w-9">
               <div>{{ item.title }}</div>
-              <div class="text-sm">${{ item.price / 100 }}</div>
+              <div class="text-sm">#{{ item.price}}</div>
             </div>
 
             <div>
@@ -46,22 +46,22 @@ const shop = useShopStore();
         <div class="divide-y divide-gray-300">
           <div class="py-3 flex justify-between">
             <div>Subtotal</div>
-            <div>${{ shop.cartSubtotal / 100 }}</div>
+            <div>#{{ shop.cartSubtotal }}</div>
           </div>
 
           <div class="py-3 flex justify-between">
             <div>Shipping</div>
-            <div>${{ shop.cartShipping / 100 }}</div>
+            <div>#{{ shop.cartShipping }}</div>
           </div>
 
           <div class="py-3 flex justify-between">
             <div>Tax</div>
-            <div>${{ (shop.cartTax / 100).toFixed(2) }}</div>
+            <div>#{{ (shop.cartTax).toFixed(2) }}</div>
           </div>
 
           <div class="py-3 flex justify-between font-bold">
             <div>Order total</div>
-            <div>${{ (shop.cartTotal / 100).toFixed(2) }}</div>
+            <div>#{{ (shop.cartTotal).toFixed(2) }}</div>
           </div>
         </div>
 

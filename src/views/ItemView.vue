@@ -14,13 +14,13 @@ const addToCart = () => {
 
 <template>
   <div class="flex flex-col md:flex-row gap-6">
-    <img class="rounded-xl bg-beige" :src="item.photo" />
+    <img class="rounded-md bg-beige w-75" :src="item.photo" />
 
     <div class="flex flex-col gap-6 md:gap-8">
       <div class="flex flex-col gap-2">
         <h2 class="text-2xl font-bold">{{ item.title }}</h2>
 
-        <div class="text-2xl">${{ item.price / 100 }}</div>
+        <div class="text-2xl">#{{ item.price }}</div>
 
         <div>{{ item.description }}</div>
       </div>

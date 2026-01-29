@@ -1,10 +1,10 @@
 import { defineStore } from "pinia";
-import coatImage from "../assets/coat_600.png";
-import heelsImage from "../assets/heels_600.png";
-import hoodieImage from "../assets/hoodie_600.png";
-import jacketImage from "../assets/jacket_600.png";
-import shirtImage from "../assets/shirt_600.png";
-import sneakersImage from "../assets/sneakers_600.png";
+import crossBody from "../assets/pictures/crossBody handbag.jpeg";
+import FNDEI from "../assets/pictures/FNDEI handbag.jpeg";
+import leather from "../assets/pictures/leather handbag.jpeg";
+import retro from "../assets/pictures/retro handbag.jpeg";
+import qualityFashion  from "../assets/pictures/quality fashion handbag.jpeg";
+
 
 export const useShopStore = defineStore("shop", {
   state: () => {
@@ -12,45 +12,38 @@ export const useShopStore = defineStore("shop", {
       forSale: [
         {
           id: "coat",
-          title: "Coat",
-          price: 2999,
-          photo: coatImage,
+          title: "Cross Body Handbag",
+          price: 8000,
+          photo: crossBody,
           description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Condimentum mattis pellentesque id nibh. Varius duis at consectetur lorem donec massa sapien faucibus.",
         },
         {
           id: "heels",
-          title: "Heels",
-          price: 2124,
-          photo: heelsImage,
+          title: "FNDEI Handbag",
+          price: 10000,
+          photo: FNDEI,
           description: "Pellentesque sit amet porttitor eget dolor morbi. Cras pulvinar mattis nunc sed blandit. Sem fringilla ut morbi tincidunt.",
         },
         {
           id: "hoodie",
-          title: "Hoodie",
-          price: 2499,
-          photo: hoodieImage,
+          title: "Leather Handbag",
+          price: 15000,
+          photo: leather,
           description: "Urna porttitor rhoncus dolor purus non enim praesent elementum. Morbi non arcu risus quis varius quam quisque id diam. Volutpat commodo sed egestas egestas fringilla phasellus faucibus.",
         },
         {
           id: "jacket",
-          title: "Jacket",
-          price: 2800,
-          photo: jacketImage,
+          title: "Retro Handbag",
+          price: 10000,
+          photo: retro,
           description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Condimentum mattis pellentesque id nibh. Varius duis at consectetur lorem donec massa sapien faucibus.",
         },
         {
           id: "shirt",
-          title: "Shirt",
-          price: 1190,
-          photo: shirtImage,
+          title: "Quality Fashion Handbag",
+          price: 10000,
+          photo: qualityFashion,
           description: "Pellentesque sit amet porttitor eget dolor morbi. Cras pulvinar mattis nunc sed blandit. Sem fringilla ut morbi tincidunt.",
-        },
-        {
-          id: "sneakers",
-          title: "Sneakers",
-          price: 2699,
-          photo: sneakersImage,
-          description: "Urna porttitor rhoncus dolor purus non enim praesent elementum. Morbi non arcu risus quis varius quam quisque id diam. Volutpat commodo sed egestas egestas fringilla phasellus faucibus.",
         },
       ],
       cart: [],
